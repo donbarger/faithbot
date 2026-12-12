@@ -7,6 +7,16 @@ day the change went live — pushing to `main` publishes immediately.
 
 ---
 
+## 2026-12-12
+
+### Removed
+
+- **The last three Chipp pages are retired (#34).** Chipp retired its legacy hosts in November, so
+  `nxtgen-faithbot.html`, `spanish-alcanzar-a-las-naciones.html` and `youversion.html` showed an empty
+  frame. Each is now a redirect stub: NxtGen FaithBot → `faithbot.html`, Alcanzar a las Naciones →
+  `recursos-en-espanol.html`, YouVersion Plan Creator → the home page. No page embeds Chipp any more,
+  and `verify-site.py` now holds the Chipp budget at 0.
+
 ## 2026-11-20
 
 ### Added

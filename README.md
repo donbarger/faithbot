@@ -72,9 +72,11 @@ the site instead of bouncing through the redirect again.
 language and one bot per worldview. The engine now handles both behind a single
 picker, so `other-languages.html` and the whole `engage-*` family are stubs.
 
-**Chipp is nearly gone.** Two pages still embed a `chipp.ai` bot:
-`nxtgen-faithbot.html` and `spanish-alcanzar-a-las-naciones.html`.
-(`spanish-copiloto-de-pastor.html` became a redirect stub to `copiloto.faithbot.tools` on 2026-11-20.)
+**Chipp is gone.** No page embeds a Chipp bot (`verify-site.py` pins the count at 0). Each old
+Chipp page is a redirect stub, so old links and printed QR codes still land somewhere:
+`spanish-copiloto-de-pastor.html` → `copiloto.faithbot.tools` and `spanish-ilustraciones-biblicas.html`
+→ Bible Pics (2026-11-20); `nxtgen-faithbot.html` → `faithbot.html`,
+`spanish-alcanzar-a-las-naciones.html` → `recursos-en-espanol.html` and `youversion.html` → home (2026-12-12).
 
 ---
 
@@ -240,9 +242,8 @@ Tracked at https://github.com/donbarger/faithbot/issues
 - **#2** `spanish-bot-de-fé.html` is committed under two Unicode spellings of "é"
   (NFC and NFD). macOS collapses them; Linux serves two URLs.
 - **#5** Real pages nothing links to: `biblepics.html`, `coffeecoach.html`,
-  `goals.html`, `ripen.html`, `youversion.html`, `nxtgen-faithbot.html`,
-  `spanish-alcanzar-a-las-naciones.html`, `spanish-ilustraciones-biblicas.html`,
-  `old-home.html`.
+  `goals.html`, `ripen.html`, `old-home.html`. (The retired Chipp pages are
+  redirect stubs now, not orphans.)
 - **#6** Three different Inter weight-sets are requested across pages.
 - **#7** Five overlapping stylesheets, plus dead nav CSS.
 
