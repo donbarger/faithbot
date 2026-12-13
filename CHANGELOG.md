@@ -11,6 +11,15 @@ day the change went live — pushing to `main` publishes immediately.
 
 ### Removed
 
+- **Dead CSS (#7).** 45 rules no page uses: the retired `.main-nav` and espresso `.tool-nav` navigations,
+  the Buy Me a Coffee footers, unused card and spacing helpers, and an old subscribe button. Also
+  `spanish-nav-override.css`, which nothing loaded. About 4.7 KB lighter
+  (main-styles 10.1 → 8.2 KB, tool-styles 6.6 → 4.3 KB). Nothing looks different: 33 screenshots of the
+  11 pages that load these sheets (desktop, phone, and the open phone menu), plus the blog and an
+  article with the live Substack feed, are pixel-identical before and after. The stylesheets were
+  never really overlapping (two of them share four rules), so there was nothing to merge.
+  `styles.css` remains only for `old-home.html` and goes when that page does (#5).
+
 - **The last three Chipp pages are retired (#34).** Chipp retired its legacy hosts in November, so
   `nxtgen-faithbot.html`, `spanish-alcanzar-a-las-naciones.html` and `youversion.html` showed an empty
   frame. Each is now a redirect stub: NxtGen FaithBot → `faithbot.html`, Alcanzar a las Naciones →

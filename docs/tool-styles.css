@@ -33,15 +33,6 @@ body {
     flex-direction: column;
 }
 
-/* Navigation Bar */
-.tool-nav {
-    background: linear-gradient(135deg, var(--espresso) 0%, var(--dark-roast) 100%);
-    border-bottom: 3px solid var(--coffee-gold);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-    position: relative;
-    z-index: 1000;
-}
-
 .nav-container {
     max-width: 100%;
     padding: 0 2rem;
@@ -68,14 +59,6 @@ body {
 
 .nav-logo:hover {
     opacity: 0.85;
-}
-
-.nav-coffee {
-    font-size: 1.5rem;
-}
-
-.nav-brand {
-    white-space: nowrap;
 }
 
 /* Mobile Menu Toggle Button */
@@ -142,75 +125,6 @@ body {
     font-weight: 600;
 }
 
-/* Dropdown Menu */
-.nav-dropdown {
-    cursor: pointer;
-}
-
-.dropdown-menu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background: var(--white);
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    min-width: 200px;
-    margin-top: 0.5rem;
-    z-index: 1000;
-    overflow: hidden;
-}
-
-.nav-dropdown:hover .dropdown-menu {
-    display: block;
-}
-
-.dropdown-menu a {
-    display: block;
-    padding: 0.75rem 1rem;
-    color: var(--espresso);
-    text-decoration: none;
-    font-weight: 500;
-    transition: background 0.2s ease;
-    white-space: nowrap;
-}
-
-.dropdown-menu a:hover {
-    background: var(--cream);
-}
-
-.dropdown-menu a.active {
-    background: var(--coffee-gold);
-    color: var(--espresso);
-    font-weight: 600;
-}
-
-/* Home Button */
-.nav-home {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    padding: 0.5rem 1rem;
-    background: rgba(255, 255, 255, 0.1);
-    color: var(--white);
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.875rem;
-    border-radius: 6px;
-    transition: all 0.3s ease;
-    flex-shrink: 0;
-}
-
-.nav-home:hover {
-    background: var(--coffee-gold);
-    color: var(--espresso);
-}
-
-.nav-home svg {
-    width: 18px;
-    height: 18px;
-}
-
 /* Tool Container */
 .tool-container {
     flex: 1;
@@ -224,24 +138,6 @@ body {
     height: 100%;
     border: none;
     display: block;
-}
-
-/* Buy Me a Coffee Footer - Bottom Right Corner */
-.bmc-footer {
-    position: fixed !important;
-    bottom: 20px !important;
-    right: 20px !important;
-    left: auto !important;
-    width: auto !important;
-    height: auto !important;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    z-index: 999;
-}
-
-.bmc-footer > div {
-    transform: scale(0.7);
 }
 
 /* Responsive Design */
@@ -265,11 +161,7 @@ body {
     .nav-toggle {
         display: flex;
     }
-    
-    /* Hide home button on mobile */
-    .nav-home {
-        display: none;
-    }
+
     
     /* Mobile menu dropdown */
     .nav-links {
@@ -326,10 +218,7 @@ body {
     .nav-container {
         height: 56px;
     }
-    
-    .nav-coffee {
-        font-size: 1.25rem;
-    }
+
     
     .nav-links {
         top: 56px;
@@ -338,13 +227,5 @@ body {
     .tool-container {
         height: calc(100vh - 56px);
     }
-    
-    .bmc-footer {
-        bottom: 10px !important;
-        right: 10px !important;
-    }
-    
-    .bmc-footer > div {
-        transform: scale(0.6);
-    }
+
 }
