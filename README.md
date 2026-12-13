@@ -239,13 +239,7 @@ Google Analytics 4, `G-S8PE79TKZ1`, on every page including the redirect stubs.
 
 Tracked at https://github.com/donbarger/faithbot/issues
 
-- **#2** `spanish-bot-de-fé.html` is committed under two Unicode spellings of "é"
-  (NFC and NFD). macOS collapses them; Linux serves two URLs.
-- **#5** Real pages nothing links to: `biblepics.html`, `coffeecoach.html`,
-  `goals.html`, `ripen.html`, `old-home.html`. (The retired Chipp pages are
-  redirect stubs now, not orphans.)
-- **#6** Three different Inter weight-sets are requested across pages.
-- **#7** Five overlapping stylesheets, plus dead nav CSS.
+None open as of 2026-12-12 (#2, #5, #6 and #7 are closed).
 
 ---
 

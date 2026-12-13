@@ -32,8 +32,8 @@ ASSET_CEILING = 150 * 1024
 CHIPP_HOSTS = r'(?:chipp\.ai|[a-z0-9-]+\.faithbot\.io)'
 CHIPP_BUDGET = 0  # all Chipp embeds retired or migrated (#34)
 EXPECTED_NAV = ['FaithBot', 'Engage Lostness', 'Bible Pics', 'Blog']
-NO_NAV = {'old-home.html'}          # dead archive, queued for deletion in #5
-FONT_EXEMPT = {'old-home.html'}     # ditto — sole user of styles.css and its font-weight: 800
+NO_NAV = set()                      # old-home.html became a redirect stub in #5
+FONT_EXEMPT = set()                 # ditto; styles.css (its font-weight: 800) went with it
 
 failures = []
 
@@ -193,8 +193,8 @@ def check_font_consistency():
     300;400;500;600;700;800), so different pages pulled different font files instead of sharing one
     cached request. Every page that asks for Inter must ask for the same weights.
 
-    old-home.html is exempt: it is an unreachable archive (deletion proposed in #5) and the only
-    page loading styles.css, whose .hero-title is the site's sole font-weight: 800.
+    No page is exempt since #5 made old-home.html a redirect stub and removed styles.css, the only
+    sheet that used font-weight: 800.
 
     Merriweather is not a violation — post.html genuinely uses it for serif body copy — so only the
     Inter portion of the URL is compared."""

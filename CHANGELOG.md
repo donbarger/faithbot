@@ -11,6 +11,13 @@ day the change went live — pushing to `main` publishes immediately.
 
 ### Removed
 
+- **The last five orphaned pages are redirects (#5).** At Don's call: `coffeecoach.html`, `goals.html`
+  and `ripen.html` (each only said the tool had been retired) and `old-home.html` (an unreachable
+  archive) now land on the home page; `biblepics.html` lands on biblepics.faithbot.tools, where the
+  nav and home card already go. Old links, bookmarks and QR codes keep working. `styles.css` and
+  `tool-styles.css`, which only these pages loaded, are gone (about 18 KB), and `verify-site.py` no
+  longer needs exemptions for `old-home.html`.
+
 - **Dead CSS (#7).** 45 rules no page uses: the retired `.main-nav` and espresso `.tool-nav` navigations,
   the Buy Me a Coffee footers, unused card and spacing helpers, and an old subscribe button. Also
   `spanish-nav-override.css`, which nothing loaded. About 4.7 KB lighter
