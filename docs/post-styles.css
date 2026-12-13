@@ -153,13 +153,6 @@
     box-shadow: 0 6px 20px rgba(62, 39, 35, 0.3);
 }
 
-/* Footer Newsletter Signup */
-.post-footer {
-    background: var(--white);
-    padding: 3rem 3.5rem;
-    border-top: 1px solid var(--cream);
-}
-
 .newsletter-signup {
     text-align: center;
 }
@@ -193,7 +186,7 @@
     margin-bottom: 1.5rem;
 }
 
-.subscribe-btn, .substack-btn {
+.substack-btn {
     display: inline-block;
     padding: 0.875rem 2rem;
     background: var(--coffee-gold);
@@ -205,7 +198,7 @@
     transition: all 0.3s ease;
 }
 
-.subscribe-btn:hover, .substack-btn:hover {
+.substack-btn:hover {
     background: var(--coffee-amber);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
@@ -236,9 +229,8 @@
     }
     
     .post-header,
-    .post-preview,
-    .continue-cta,
-    .post-footer {
+.post-preview,
+.continue-cta {
         padding-left: 2rem;
         padding-right: 2rem;
     }
@@ -262,9 +254,8 @@
 
 @media (max-width: 480px) {
     .post-header,
-    .post-preview,
-    .continue-cta,
-    .post-footer {
+.post-preview,
+.continue-cta {
         padding-left: 1.5rem;
         padding-right: 1.5rem;
     }
